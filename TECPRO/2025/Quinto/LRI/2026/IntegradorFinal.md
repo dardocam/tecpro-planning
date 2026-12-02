@@ -71,7 +71,8 @@ Servidor Google
  ▼
 PC
 ```
-
+---
+- Es posible obterner toda esta información solo con el comando PING?
 ---
 
 ### 3. Análisis mediante TRACERT / TRACEROUTE
